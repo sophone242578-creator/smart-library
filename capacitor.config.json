@@ -1,0 +1,6 @@
+{
+  "appId": "com.smartlibrary.app",
+  "appName": "SmartLibrary",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
